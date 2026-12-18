@@ -30,3 +30,8 @@ before implementation.
 The current research does not establish provider prices, native throughput,
 invoice guarantees, security qualification or an accounting standard
 implementation. External references may change; verify before reuse.
+
+## Project-centered allocation reference
+
+- [Cine Toaster reference case](reference-cine-toaster.md) links its repository evidence (CT-0037, CT-0058, CT-0061) and conceptual allocation/WBS references, with no claims of reproduced native execution.
+- [SQLite transactionality](https://www.sqlite.org/transactional.html), [isolation](https://sqlite.org/isolation.html) and [atomic commit](https://sqlite.org/atomiccommit.html) inform the [FX0 authority comparison](research/financial-authority.md); AROS filesystem and lifecycle qualification remains necessary.
