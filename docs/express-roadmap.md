@@ -70,3 +70,16 @@ multi-host distributed budget consensus, full graphical dashboards and
 domain-specific production UX. Design extension compatibility now without
 implementing speculative frameworks. No new dependency required for
 existing Sapience Express deliveries.
+
+
+## Concrete follow-on: RunPod Express
+
+[Joint RX0–RX8 proposal](https://github.com/JJDSNT/aros-sapience/blob/main/docs/runpod-express-roadmap.md) will exercise FX1–FX5 slices using real
+provider price references, scoped project/activity authorization, reservation,
+usage and time-bucketed billing reconciliation, including output-based public
+Model APIs and worker-time Serverless billing. This is not a requirement
+for the independent FX1–FX4 checkpoint or a provider connection authorized
+by FinOps Express. RX4–RX7 must use qualified applicable controls; manual
+budget or mock evidence does not qualify integrated paid admission.
+FX0 authority and persistence decisions remain open. No change to existing
+priorities or authorization to spend.
