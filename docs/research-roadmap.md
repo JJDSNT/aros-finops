@@ -44,9 +44,18 @@ Reproduce these simple fixtures before extending; record actual executed
 test commands, versions, configurations and failures in future evidence,
 not merely expected outputs.
 
+## Proposed Express slice
+
+[FX0–FX8](express-roadmap.md) maps this research onto a candidate native delivery.
+The [Cine Toaster reference](reference-cine-toaster.md) adds project/activity,
+orthogonal deliverable and BU attribution, shared charge conservation and
+rejected work. F1/F3/F6/F7/F8 must account for these dimensions, not impose
+an organizational hierarchy. The new sequential allocation fixture passed
+12/12 checks; data and limitations are linked in the reference.
+
 ## Next work
 
-Investigate F3 in detail: who holds the financial authority under concurrent
+Continue [FX0 financial authority review](research/financial-authority.md) and F3 in detail: who holds the financial authority under concurrent
 native applications, agents and workflows, how delegated contexts and
 reservations survive process/library failure, and when persistence is
 necessary. Compare native mechanisms before choosing library/daemon/schema.
