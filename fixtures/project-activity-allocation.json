@@ -1,0 +1,103 @@
+{
+  "currency": "USD",
+  "scale": 2,
+  "synthetic": true,
+  "project": "film-demo",
+  "charges": [
+    {
+      "id": "e1",
+      "activity": "image",
+      "deliverable": "scene-01",
+      "amount": 1200,
+      "outcome": "accepted",
+      "allocations": {
+        "art": 1200
+      }
+    },
+    {
+      "id": "e2",
+      "activity": "image",
+      "deliverable": "scene-01",
+      "amount": 800,
+      "outcome": "rejected",
+      "allocations": {
+        "art": 800
+      }
+    },
+    {
+      "id": "e3",
+      "activity": "video",
+      "deliverable": "scene-01",
+      "amount": 3000,
+      "outcome": "accepted",
+      "allocations": {
+        "post": 3000
+      }
+    },
+    {
+      "id": "e4",
+      "activity": "video",
+      "deliverable": "scene-02",
+      "amount": 2000,
+      "outcome": "accepted",
+      "allocations": {
+        "post": 2000
+      }
+    },
+    {
+      "id": "e5",
+      "activity": "shared-infrastructure",
+      "deliverable": null,
+      "amount": 1001,
+      "outcome": "not-applicable",
+      "allocations": {
+        "art": 334,
+        "post": 667
+      }
+    },
+    {
+      "id": "e6",
+      "activity": "unattributed",
+      "deliverable": null,
+      "amount": 300,
+      "outcome": "unknown",
+      "allocations": {
+        "unallocated": 300
+      }
+    },
+    {
+      "id": "e7",
+      "activity": "image",
+      "deliverable": "scene-01",
+      "amount": -100,
+      "outcome": "adjustment",
+      "adjusts": "e1",
+      "allocations": {
+        "art": -100
+      }
+    }
+  ],
+  "deliveryRetry": "e2",
+  "expected": {
+    "total": 8201,
+    "byActivity": {
+      "image": 1900,
+      "video": 5000,
+      "shared-infrastructure": 1001,
+      "unattributed": 300
+    },
+    "byDeliverable": {
+      "scene-01": 4900,
+      "scene-02": 2000,
+      "unassigned": 1301
+    },
+    "byBU": {
+      "art": 2234,
+      "post": 5667,
+      "unallocated": 300
+    },
+    "rejectedCost": 800,
+    "acceptedImageCount": 1,
+    "netImageCostPerAccepted": 1900
+  }
+}
