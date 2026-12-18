@@ -16,3 +16,18 @@ priorities. Next: investigate atomic shared budget authority, delegated
 contexts, crash/restart reservation recovery and whether/where persistence
 is needed, then map semantic records back to ecosystem contracts. Owner
 review before implementation and any API/ABI or physical design choice.
+
+2026-12-18 — Proposed [FinOps Express FX0–FX8](../docs/express-roadmap.md),
+with [Cine Toaster](../docs/reference-cine-toaster.md) as concrete reference,
+not a required implementation dependency. Owner prefers project/activity
+orientation, optional BU/cost center and generic deliverable attribution.
+Existing Cine Toaster documentation identifies budget, execution identity
+and billing allocation (CT-0037/0058/0061); no direct native or provider test.
+Seven-origin synthetic allocation fixture plus delivery retry passed 12/12
+sequential arithmetic assertions; not a concurrency, rate or rounding-driver
+qualification. [FX0](../docs/research/financial-authority.md) compares library,
+native authority, transactional storage and hybrid alternatives. No physical
+architecture, persistence or implementation selected. Next: obtain owner
+review; plan concurrent/crash recovery experiments and confirm F1–F3
+semantic records. Preserve current Express priorities; standalone FinOps
+and direct Agents/Flow economic access are design objectives.
