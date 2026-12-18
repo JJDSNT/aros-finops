@@ -13,7 +13,7 @@ packaging and leverages native AROS interfaces rather than inventing a broker.
 | Live capability, compatibility, runtime admission and dispatch | Inference |
 | Economic estimate, financial reservation, allocation and reconciliation | FinOps capability (exact deployment/persistence TBD) |
 | External charge, actual tariff and invoice | Supplier/billing authority |
-| Goal, workflow, task outcome and delegated scope | Agents, Flow or calling application |
+| Project/activity context, goal, workflow, task outcome and delegated scope | Agents, Flow or calling application |
 | Tool operation/protocol | MCP or native provider |
 | Spending/egress/provisioning authorization | Explicit authorized user/application policy; never inferred from catalog presence |
 
@@ -25,7 +25,7 @@ flowchart TD
     I -->|"Dispatch eligible target"| E["Local CPU/GPU or authorized remote provider"]
     E -->|"Result + usage evidence"| I
     I -->|"Meter / settle"| F
-    A -->|"Outcome / attribution"| F
+    A <-->|"Direct scoped budget query / reserve / outcome attribution"| F
     P -->|"Offer references / acquisition costs"| F
     F -->|"Lifecycle recommendations"| P
 ```
@@ -90,7 +90,7 @@ and [Passarela economic catalog research](https://github.com/JJDSNT/aros-modelhu
 |---|---|
 | OfferingRef | stable model revision, provider-scoped model/endpoint, supplier/reseller, billing scope, deployment/region |
 | Rate or PriceRef | meter/SKU, unit, tier, currency, effective interval, source and observed time, account/contract scope, price type |
-| EconomicContext | authorized workload/goal/workflow/project/agent scope, parent context, budget policy reference, authorization |
+| EconomicContext | authorized project/activity scope, optional deliverable and organizational dimensions, workload/goal/workflow/agent scope, parent context, budget policy reference, authorization |
 | Quote | estimate and conservative exposure where evidenced, price snapshot, assumptions, currency, expiry and unknowns |
 | Reservation | unique id, scopes, amount, state, lease/expiry semantics, dispatch exposure/evidence |
 | UsageEvent | source and stable event id, chargeable attempt, workload/trace correlation, meter quantity/unit, actual provider/offer, outcome |
@@ -108,6 +108,22 @@ record overages rather than clipping. Preserve history when models are moved,
 retired or deleted. Pricing profiles and financial history are not portable
 shared MODELS: artifact metadata. No credentials or prompt/tool content in
 accounting data by default. Restrict access and minimize retention.
+
+## Work-centered allocation
+
+Project and activity/work package are first-class cost objects; optional
+caller-defined deliverables (e.g. scene/shot/take), BU, cost center and
+funding source are orthogonal dimensions. Do not require BU -> project
+hierarchy or a film-specific schema. A single origin cost may be viewed
+by many dimensions or apportioned using explicit versioned rules; do not
+sum overlapping views as if they were separate charges. Direct/shared,
+unallocated, rejected work, refunds, and allocation provenance are recorded.
+Financial policy validates the authorized scope independently of labels.
+Agents and Flow can access FinOps directly to query, reserve, delegate and
+settle economic contexts independently of any Inference call. Their
+downstream calls carry the scoped context; don't reserve the same exposure
+twice. See [reference case](reference-cine-toaster.md) and
+[proposed Express](express-roadmap.md).
 
 ## Financial control
 
