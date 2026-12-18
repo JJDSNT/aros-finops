@@ -11,7 +11,7 @@ without becoming a mandatory runtime dependency.
 
 - **Metering:** attributable resource and service consumption across modalities.
 - **Pricing:** versioned rates, units, account scope and provenance.
-- **Cost allocation:** applications, agents, workflow runs, models and providers.
+- **Cost allocation:** project and activity first, domain-defined deliverables, optional BU/cost center, application, agent, workflow, model and provider dimensions.
 - **Budget management:** limits, estimates, reservations, settlement and recovery.
 - **Forecasting:** demand, capacity, commitment and lifecycle scenarios.
 - **Optimization:** quality- and SLO-constrained cost per useful outcome.
@@ -35,10 +35,23 @@ where required, executes on the selected eligible target, and reports usage.
 FinOps can in turn recommend acquisition, retention or relocation to Passarela.
 The supplier remains the authority for actual external charges.
 
+## Project-centered economic control
+
+The work is the primary cost object: project, activity and associated
+workloads. Deliverables (such as scenes or shots in a film) and optional
+business units/cost centers are independent dimensions, not a mandatory
+organizational tree. Users and authorized agents/workflows may directly
+query budget availability and reserve against a scoped project/activity
+without going through Inference. [Cine Toaster](https://github.com/JJDSNT/cine_toaster)
+provides a concrete reference case, not a runtime dependency.
+
 ## Documentation
 
 - [Architecture and authority boundaries](docs/architecture.md)
 - [Research roadmap and experiments](docs/research-roadmap.md)
+- [FinOps Express — proposed delivery FX0–FX8](docs/express-roadmap.md)
+- [Cine Toaster project/activity reference case](docs/reference-cine-toaster.md)
+- [FX0 financial authority research](docs/research/financial-authority.md)
 - [Research references and existing evidence](docs/references.md)
 - [Project continuity](AI_context/current_state.md)
 
