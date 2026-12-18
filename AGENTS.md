@@ -1,11 +1,16 @@
 # Development guidance
 
 Read README.md, docs/architecture.md, docs/research-roadmap.md,
-docs/references.md and AI_context/current_state.md before work. The repository
+docs/references.md and AI_context/current_state.md before work. Read the
+[proposed Express roadmap](docs/express-roadmap.md),
+[reference case](docs/reference-cine-toaster.md) and
+[FX0 authority review](docs/research/financial-authority.md) for relevant work. The repository
 is a research laboratory, not authorization to implement a production library,
 daemon, persistent schema, paid integrations or new Express deliverables.
 Record hypotheses, alternative designs, exact evidence and open decisions.
-Do not freeze ABI or persistence before owner review and qualification.
+Preserve work-centered project/activity accounting, optional organizational
+dimensions, generic deliverable identities and financial authorization
+separate from attribution. Do not freeze ABI or persistence before owner review and qualification.
 Keep the roadmap authoritative and the continuity record synchronized.
 
 Respect the accepted contracts and existing priorities of
